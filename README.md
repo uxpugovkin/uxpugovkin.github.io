@@ -105,7 +105,7 @@ divider between groups, as in the Figma `github-sidebar`: the four desktop cases
 
 A menu item can also link to another site: give it the full address and `external: true`, and it opens in a new
 browser tab (prefetch.js skips it). Example:
-`{ id: "design-system", title: "Habibi UI", href: "https://uxpugovkin.github.io/habibi-ui/ds/tables", icon: "folder", external: true }`
+`{ id: "design-system", title: "Habibi UI", href: "https://uxpugovkin.github.io/habibi-ui/", icon: "folder", external: true }`
 
 ## Case study sections
 
@@ -176,8 +176,8 @@ Each half is up to 564px; export them at 1032px with a 564px copy. When the bloc
 ## Cards
 
 Every case study has the reflection block (Figma: `image-frame`) right after Outcomes,
-as a `<section class="cards">` with two equal columns. Every case study uses the set below (T-bank calls the Problem card "Task"). Situation is a plain `<p class="body-c-regular">`; the others are usually
-`<ul class="card__list">` bullet lists, `<ol class="card__list">` numbered lists (T-bank Actions), a `<p>` followed by a list,
+as a `<section class="cards">` with two equal columns. Every case study uses the set below (T-bank and Raiffeisen Bank call the Problem card "Task"). Situation is a plain `<p class="body-c-regular">`; the others are usually
+`<ul class="card__list">` bullet lists, `<ol class="card__list">` numbered lists (T-bank and Raiffeisen Bank Actions), a `<p>` followed by a list,
 or a `<p>` when the card is one paragraph or a "..." placeholder:
 
 | Column | Card | Classes |

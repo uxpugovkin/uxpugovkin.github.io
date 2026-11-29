@@ -32,7 +32,7 @@ window.SITE = {
     { id: "raiffeisen-bank", title: "Raiffeisen Bank", href: "raiffeisen-bank/", icon: "desktop" },
     { id: "t-bank", title: "T-bank", href: "t-bank/", icon: "desktop" },
     { divider: true },
-    { id: "design-system", title: "Habibi UI", href: "https://uxpugovkin.github.io/habibi-ui/ds/tables",
+    { id: "design-system", title: "Habibi UI", href: "https://uxpugovkin.github.io/habibi-ui/",
       icon: "folder", external: true }
   ]
 };
