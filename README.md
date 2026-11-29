@@ -176,7 +176,7 @@ Each half is up to 564px; export them at 1032px with a 564px copy. When the bloc
 ## Cards
 
 Every case study has the reflection block (Figma: `image-frame`) right after Outcomes,
-as a `<section class="cards">` with two equal columns. Every case study uses the set below (T-bank and Raiffeisen Bank call the Problem card "Task"). Situation is a plain `<p class="body-c-regular">`; the others are usually
+as a `<section class="cards">` with two equal columns. Every case study uses the set below (Sberbank Technology, Raiffeisen Bank and T-bank call the Problem card "Task"). Situation is a plain `<p class="body-c-regular">`; the others are usually
 `<ul class="card__list">` bullet lists, `<ol class="card__list">` numbered lists (T-bank and Raiffeisen Bank Actions), a `<p>` followed by a list,
 or a `<p>` when the card is one paragraph or a "..." placeholder:
 
