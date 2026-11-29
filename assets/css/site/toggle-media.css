@@ -1,25 +1,22 @@
 /* ==========================================================================
-   TOGGLE MEDIA — Legacy vs Current  (Figma: legaсy-demo-ma / -raiffeisen / -t-bank)
+   TOGGLE MEDIA — Legacy with an AI scene  (Figma: legaсy-demo-ma / -raiffeisen / -t-bank)
 
-   Four images share one 1140 × 640 slot, like the four variants of the
-   Figma component (Type = Legacy / Current × AI-scene = True / False).
-   The segment group picks the type, the switch picks the AI scene, and
-   the image cross-fades.
+   Two images share one 1140 × 640 slot, like the two variants of the
+   Figma component (AI-scene = True / False). The switch picks the AI
+   scene, and the image cross-fades.
 
    ┌──────────────────────────────────────────┐
-   │ [Legacy|Current]  ← habibi segment-group │
    │                                          │
-   │         one of the four images           │
+   │          one of the two images           │
    │                                          │
    │                     ┌──────────────────┐ │
-   │                     │ (●─) AI scene    │ │ ← frosted pill with
+   │                     │ AI scene (●─)    │ │ ← frosted pill with
    │                     └──────────────────┘ │   the switch
    └──────────────────────────────────────────┘
 
-   In HTML each image carries data-type="legacy|current" and
-   data-ai="true|false". assets/js/toggle-media.js puts aria-hidden="true"
-   on the three images that are not shown; the CSS below makes them
-   transparent.
+   In HTML each image carries data-ai="true|false".
+   assets/js/toggle-media.js puts aria-hidden="true" on the image that is
+   not shown; the CSS below makes it transparent.
 
    Used on MA.direct, Raiffeisen Bank and T-bank.
    ========================================================================== */
@@ -54,15 +51,6 @@
 /* The images not shown are made transparent */
 .toggle-media__image[aria-hidden="true"] {
   opacity: 0;
-}
-
-/* Legacy / Current segments: 16px from the top and left edges
-   (Figma: segment-group at 16, 16) */
-.toggle-media__segments {
-  position: absolute;
-  top: var(--space-16);
-  left: var(--space-16);
-  z-index: 1;
 }
 
 /* The frosted pill (Figma: Frame 5): 12px from the right and bottom edges,

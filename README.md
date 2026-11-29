@@ -47,12 +47,12 @@ assets/css/                HOW THINGS LOOK
     case-section.css       numbered text sections (01, 02…), JTBD block, tablet layout
     home-cards.css         the big cards on the home page
     media.css              image blocks, video, images side by side
-    toggle-media.css       Legacy vs Current: four images, segments + a switch
+    toggle-media.css       Legacy block: two images + the "AI scene" switch
     arrow.css              the down arrow between before / after
     reflection-cards.css   Situation, Actions, Problem, Result, Fails
     button.css             habibi button, all variants
     switch.css             habibi switch
-    segment.css            habibi segment-group
+    segment.css            habibi segment-group (not used on any page right now)
     image-loader.css       grey pulsing placeholder while images load
     tag.css                habibi tag
     mobile.css             phone layout (below 768px) — always last
@@ -63,7 +63,7 @@ assets/js/                 WHAT MOVES
   sidebar.js               builds the sidebar on every page from config.js
   mobile-bar.js            hides the phone top bar on scroll down, shows it on scroll up
   image-loader.js          shows the placeholder until each image has loaded
-  toggle-media.js          the Legacy / Current segments and "AI scene" switch
+  toggle-media.js          the "AI scene" switch on the Legacy block
   prefetch.js              loads the other case studies, the video and the images below ahead
   card-hover.js            home page only: card hover keeps working while the page scrolls
 
@@ -92,7 +92,7 @@ visuals                  cover scenes and other rendered artwork
 
 A case page's `Content` frame is the page's blocks in order, so the frames read top to bottom the
 same way the HTML does. The `legacy-vs-new` section beside it holds the raw 1440 × 872 screens the
-Legacy vs Current block and the section images are exported from.
+Legacy block and the section images are exported from.
 
 ## Add a case study
 
@@ -102,13 +102,13 @@ Legacy vs Current block and the section images are exported from.
    `{ id: "new-project", title: "New Project", href: "new-project/", icon: "desktop" }`
 
 The menu on every page updates automatically. Icons (Figma `icons/…`, stored in `icons.js`):
-`desktop` for web and desktop products, `phone` for mobile apps, `worker` for tools and systems. `{ divider: true }` draws the 2px
-divider between groups, as in the Figma `github-sidebar`: the four desktop cases, a divider, MA.mobile, a divider,
-then "My own Design System".
+`desktop` for web and desktop products, `phone` for mobile apps, `worker` for tools and systems, `folder` for collections. `{ divider: true }` draws the 2px
+divider between groups, as in the Figma `github-sidebar`: the four desktop cases, a divider, then "Habibi UI".
+MA.mobile is not in the menu; its page is reached from its card on the home page.
 
 A menu item can also link to another site: give it the full address and `external: true`, and it opens in a new
 browser tab (prefetch.js skips it). Example:
-`{ id: "design-system", title: "My own Design System", href: "https://uxpugovkin.github.io/habibi-ui/ds/tables", icon: "worker", external: true }`
+`{ id: "design-system", title: "Habibi UI", href: "https://uxpugovkin.github.io/habibi-ui/ds/tables", icon: "folder", external: true }`
 
 ## Case study sections
 
@@ -168,7 +168,7 @@ others the small one, and clicking an image opens it full size.
 
 Wrap every image in `<span class="image-loader">` (add `image-loader--spinner` for large ones).
 Every image slot is rounded with habibi `radius/l` (10px) and clips its image, as in Figma, so images,
-the video, the Legacy vs Current switchers and the home cards all share one corner.
+the video, the Legacy blocks and the home cards all share one corner.
 While it loads, it shows the habibi skeleton pulse (and loader), sized to the image so nothing jumps.
 Always write an `alt` that says what the image shows.
 
@@ -179,9 +179,7 @@ Each half is up to 564px; export them at 1032px with a 564px copy. When the bloc
 ## Cards
 
 Every case study has the reflection block (Figma: `image-frame`) right after Outcomes,
-as a `<section class="cards">` with two equal columns. Sberbank Technology, MA.direct and Raiffeisen Bank
-use the current set below; T-bank still has the older Problem · Hard work / Smart work · Shipped impact set
-in the same slots. Situation is a plain `<p class="body-c-regular">`; the others are usually
+as a `<section class="cards">` with two equal columns. Every case study uses the set below. Situation is a plain `<p class="body-c-regular">`; the others are usually
 `<ul class="card__list">` bullet lists, or a `<p>` when the card is one paragraph or a "..." placeholder:
 
 | Column | Card | Classes |
@@ -231,13 +229,13 @@ The habibi **switch** (Accent, compact) is a `<button role="switch" aria-checked
 `<span class="switch"><span class="switch__knob"></span></span>` inside; `switch-and-text` adds the label.
 Hover and disabled states come from the library, and inside `dir="rtl"` it mirrors like the Figma rtl variant.
 
-A **toggle-media** block is the Legacy vs Current block on MA.direct, Raiffeisen Bank and T-bank (Figma
-`legaсy-demo-ma`, `legaсy-demo-raiffeisen`, `legaсy-demo-t-bank`). Four images share one 1140×640 slot, one per
-component variant: `legacy-ai-scene`, `legacy-ui`, `current-ai-scene` and `current-ui`, each as `-1x.webp` (1140px) and
-`-2x.webp` (2280px). Export each variant whole, with the segment group and the switch hidden, so the picture comes out
-already cropped to the slot. Each `<img>` carries `data-type="legacy|current"` and `data-ai="true|false"`.
-The habibi **segment group** (`site/segment.css`, top left) picks Legacy or Current, the switch picks the AI scene;
-`toggle-media.js` shows the matching image, keeps screen readers on it, and GoatCounter counts the clicks.
+A **toggle-media** block is the Legacy block on MA.direct, Raiffeisen Bank and T-bank (Figma
+`legaсy-demo-ma`, `legaсy-demo-raiffeisen`, `legaсy-demo-t-bank`). Two images share one 1140×640 slot, one per
+component variant: `legacy-ai-scene` (AI scene = true) and `legacy-ui` (AI scene = false), each as `-1x.webp` (1140px) and
+`-2x.webp` (2280px). Export each variant whole, with the switch hidden, so the picture comes out
+already cropped to the slot. Each `<img>` carries `data-ai="true|false"`.
+The switch picks the AI scene; `toggle-media.js` shows the matching image, keeps screen readers on it, and
+GoatCounter counts the clicks. (There is no Legacy / Current segment group any more; `site/segment.css` is kept for later.)
 The switch sits in a frosted pill (`toggle-media__control`) that carries `data-theme="olive-night"`, the same fixed colour mode it has in Figma; on smaller blocks the pill gets a dark tint so the label stays readable.
 
 ## Prefetch

@@ -1,46 +1,35 @@
 /* ==========================================================================
-   TOGGLE MEDIA — the Legacy vs Current block
+   TOGGLE MEDIA — the Legacy block with the "AI scene" switch
 
-   Used on MA.direct, Raiffeisen Bank and T-bank. One block holds four
-   images, a Legacy / Current segment group and an "AI scene" switch.
-   - a segment click sets data-type on the block ("legacy" or "current")
-     and presses that segment (aria-pressed)
+   Used on MA.direct, Raiffeisen Bank and T-bank. One block holds two
+   images of the legacy product and an "AI scene" switch:
    - a switch click flips aria-checked, which moves the knob
-   Then the one image that matches both (data-type and data-ai) is shown;
-   the other three get aria-hidden="true", which the CSS fades out
+   Then the image whose data-ai matches the switch is shown; the other one
+   gets aria-hidden="true", which the CSS fades out
    (assets/css/site/toggle-media.css) and screen readers skip.
 
-   The starting state comes from the HTML: data-type on the block and
-   aria-checked on the switch.
+   The starting state comes from the HTML: aria-checked on the switch.
    ========================================================================== */
 
 
 // Sets up one toggle block
 function setUpToggle(block) {
   var switchButton = block.querySelector('[role="switch"]');
-  var segments = block.querySelectorAll(".segment");
   var images = block.querySelectorAll(".toggle-media__image");
 
   if (!switchButton) {
     return;
   }
 
-  // Show the image that matches the segment and the switch, hide the rest
+  // Show the image that matches the switch, hide the other one
   function update() {
-    var type = block.getAttribute("data-type");
     var ai = switchButton.getAttribute("aria-checked");
 
-    for (var i = 0; i < segments.length; i++) {
-      var isPressed = segments[i].getAttribute("data-type") === type;
-      segments[i].setAttribute("aria-pressed", isPressed ? "true" : "false");
-    }
-
-    for (var j = 0; j < images.length; j++) {
-      var image = images[j];
-      if (image.getAttribute("data-type") === type && image.getAttribute("data-ai") === ai) {
-        image.removeAttribute("aria-hidden");
+    for (var i = 0; i < images.length; i++) {
+      if (images[i].getAttribute("data-ai") === ai) {
+        images[i].removeAttribute("aria-hidden");
       } else {
-        image.setAttribute("aria-hidden", "true");
+        images[i].setAttribute("aria-hidden", "true");
       }
     }
   }
@@ -51,14 +40,6 @@ function setUpToggle(block) {
     switchButton.setAttribute("aria-checked", isOnNow ? "false" : "true");
     update();
   });
-
-  // A segment click picks Legacy or Current
-  for (var k = 0; k < segments.length; k++) {
-    segments[k].addEventListener("click", function () {
-      block.setAttribute("data-type", this.getAttribute("data-type"));
-      update();
-    });
-  }
 
   // Start in the state written in the HTML
   update();

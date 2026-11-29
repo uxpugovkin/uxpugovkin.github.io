@@ -35,7 +35,7 @@
          sidebar.js       builds the sidebar from the two files above
          mobile-bar.js    hides the phone top bar on scroll down
          image-loader.js  grey pulsing placeholder until images load
-         toggle-media.js  the Legacy / Current segments and "AI scene" switch
+         toggle-media.js  the "AI scene" switch on the Legacy image
          prefetch.js      loads the other case studies ahead -->
     <script src="../assets/js/config.js"></script>
     <script src="../assets/js/icons.js"></script>
@@ -105,7 +105,7 @@
             <article class="card card--grow">
               <h2 class="card__title body-a-regular">Result</h2>
               <ul class="card__list body-c-regular">
-                <li>Cut design time by 4 times with <a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/abac-to-be" target="_blank" rel="noopener">Claude-coded prototypes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                <li>Cut design time by 4 times with <a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/" target="_blank" rel="noopener">Claude-coded prototypes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
                 <li>Incident investigation speed with JSON diffs (15&nbsp;min → 2&nbsp;min, estimated)</li>
                 <li>Engineers create and debug policies faster (depends on access complexity)</li>
                 <li>Reduced friction points in core user journeys (9 → 7 for JSON diffs)</li>
@@ -149,7 +149,7 @@
           <span class="image-loader image-loader--spinner">
             <img class="media__image" src="../assets/img/sbertech/users-before-1140.webp" srcset="../assets/img/sbertech/users-before-1140.webp 1140w, ../assets/img/sbertech/users-before-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="876" alt="Before: the ABAC Users list for res-domain-144 — a plain table of login, name, surname, patronymic, ID and last sync time, with nothing showing which records are broken." loading="lazy" decoding="async">
+                 width="2160" height="720" alt="Before: the Users list in ABAC (Platform V) for domain res-domain-144, with five separate filter fields (Login, Name, Surname, Patronymic, ID) and a Last sync filter above a plain table of logins, names, IDs and last sync times." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
@@ -159,7 +159,7 @@
           <span class="image-loader image-loader--spinner">
             <img class="media__image" src="../assets/img/sbertech/users-after-1140.webp" srcset="../assets/img/sbertech/users-after-1140.webp 1140w, ../assets/img/sbertech/users-after-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="1308" alt="After: the redesigned Users list with Status, Domain attributes, Base attributes and Last sync columns, a “Warnings only” toggle and Import and Export buttons. Broken records stand out: missing attributes are flagged in red as “Empty”, and a stale sync shows as “72h ago”." loading="lazy" decoding="async">
+                 width="2160" height="1152" alt="After: the redesigned Users list with one search bar, Status and Last sync filters, a Warnings only switch and Import and Export buttons. New columns show each user’s status (Active, Blocked, Inactive) and whether domain and base attributes are filled; empty attributes and a 72h-old sync are highlighted in red." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
@@ -186,21 +186,21 @@
            Each image: the 1140px file for normal screens, the 2160px file for
            retina screens and when clicked (opens full size). -->
       <figure class="media">
-        <a class="media__link" href="../assets/img/sbertech/attr-diff-1-2160.webp">
+        <a class="media__link" href="../assets/img/sbertech/attr-diff-before-2160.webp">
           <span class="image-loader image-loader--spinner">
-            <img class="media__image" src="../assets/img/sbertech/attr-diff-1-1140.webp" srcset="../assets/img/sbertech/attr-diff-1-1140.webp 1140w, ../assets/img/sbertech/attr-diff-1-2160.webp 2160w"
+            <img class="media__image" src="../assets/img/sbertech/attr-diff-before-1140.webp" srcset="../assets/img/sbertech/attr-diff-before-1140.webp 1140w, ../assets/img/sbertech/attr-diff-before-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="876" alt="Platform V ABAC, JSON panel for walker85@acme.corp in Comparison mode. The Difference tab compares two snapshots of the user’s domain attributes and highlights what changed: status went from active to suspended, ISO27001 was added to compliance zones, spend limit rose from 50,000 to 75,000 and delegated approval was turned off. Six unchanged lines are collapsed." loading="lazy" decoding="async">
+                 width="2160" height="720" alt="Before: the JSON panel for walker85@acme.corp in Comparison mode, set to compare with constantinopolski.b.e@acme.corp, showing a line-by-line difference with changed values struck through and replaced, but without labels saying which side is which." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
         <!-- Down arrow -->
         <svg class="media__arrow" width="32" height="32" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.0017 26.3166L24.8267 17.4916C23.9154 16.5804 22.4381 16.5804 21.5268 17.4916L17.335 21.6835L17.335 6L14.6683 6L14.6683 21.6833L10.4766 17.4916C9.56535 16.5804 8.08797 16.5804 7.17674 17.4916L16.0017 26.3166Z"/></svg>
-        <a class="media__link" href="../assets/img/sbertech/attr-diff-2-2160.webp">
+        <a class="media__link" href="../assets/img/sbertech/attr-diff-result-2160.webp">
           <span class="image-loader image-loader--spinner">
-            <img class="media__image" src="../assets/img/sbertech/attr-diff-2-1140.webp" srcset="../assets/img/sbertech/attr-diff-2-1140.webp 1140w, ../assets/img/sbertech/attr-diff-2-2160.webp 2160w"
+            <img class="media__image" src="../assets/img/sbertech/attr-diff-result-1140.webp" srcset="../assets/img/sbertech/attr-diff-result-1140.webp 1140w, ../assets/img/sbertech/attr-diff-result-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="1308" alt="The same panel comparing two users, A: walker85@acme.corp and B: constantinopolski.b.e@acme.corp. Changed values are highlighted, including status, department, grade, risk score, MFA status, tags and notes. The prod-deploy role exists only for A, while the security-reviewer role, a passkey and a reviewedBy entry exist only for B." loading="lazy" decoding="async">
+                 width="2160" height="1152" alt="After: the same JSON comparison with labels A: walker85@acme.corp and B: constantinopolski.b.e@acme.corp. One unified column shows both values of each changed attribute on a single line, lines only in A or only in B are marked in pink and purple, and unchanged lines are collapsed." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
@@ -219,7 +219,7 @@
           <span class="image-loader image-loader--spinner">
             <img class="media__image" src="../assets/img/sbertech/attr-diff-split-1140.webp" srcset="../assets/img/sbertech/attr-diff-split-1140.webp 1140w, ../assets/img/sbertech/attr-diff-split-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="1308" alt="The alternative split view of the same comparison: A: walker85@acme.corp and B: constantinopolski.b.e@acme.corp sit in two side-by-side columns, each with its own line numbers. Changed lines are highlighted in both columns, the prod-deploy role is marked only on the left, and the security-reviewer role, a passkey and a reviewedBy entry only on the right." loading="lazy" decoding="async">
+                 width="2160" height="1152" alt="The rejected alternative: the same JSON comparison as a split view, with walker85@acme.corp on the left and constantinopolski.b.e@acme.corp on the right, so the eye has to jump between the two columns to match changed rows." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
@@ -247,11 +247,19 @@
            Each image: the 1140px file for normal screens, the 2160px file for
            retina screens and when clicked (opens full size). -->
       <figure class="media">
-        <a class="media__link" href="../assets/img/sbertech/policy-playground-2160.webp">
+        <a class="media__link" href="../assets/img/sbertech/policy-evaluation-2160.webp">
           <span class="image-loader image-loader--spinner">
-            <img class="media__image" src="../assets/img/sbertech/policy-playground-1140.webp" srcset="../assets/img/sbertech/policy-playground-1140.webp 1140w, ../assets/img/sbertech/policy-playground-2160.webp 2160w"
+            <img class="media__image" src="../assets/img/sbertech/policy-evaluation-1140.webp" srcset="../assets/img/sbertech/policy-evaluation-1140.webp 1140w, ../assets/img/sbertech/policy-evaluation-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="1308" alt="The policy playground in Platform V Flow Designer, in a dark theme: a file tree with policy.rego open, a code editor showing a sample ABAC policy, an Auth context panel with a test user’s attributes, and a Result panel showing the decision, allow: true, after pressing Run." loading="lazy" decoding="async">
+                 width="2160" height="1152" alt="The REGO playground, dark theme: a project tree on the left, policy.rego open in the editor, and the Auth context panel with the Add from fixtures menu open, listing fixture files such as minimal-reader.fixture.json and sap-dimension-admin.fixture.json. The Result panel says results will appear after the first execution." loading="lazy" decoding="async">
+          </span>
+          <span class="visually-hidden">(opens full size)</span>
+        </a>
+        <a class="media__link" href="../assets/img/sbertech/policy-result-allow-2160.webp">
+          <span class="image-loader image-loader--spinner">
+            <img class="media__image" src="../assets/img/sbertech/policy-result-allow-1140.webp" srcset="../assets/img/sbertech/policy-result-allow-1140.webp 1140w, ../assets/img/sbertech/policy-result-allow-2160.webp 2160w"
+                 sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
+                 width="2160" height="1152" alt="The REGO playground after a run: policy.rego in the editor, a user’s auth context JSON loaded as input, and the Result panel showing ALLOW in 9 ms on OPA version 1.15.2, with the policy’s obligations — row-level security conditions on project, clearance rank and region, MFA and masking rules." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
@@ -284,7 +292,7 @@
           <span class="image-loader image-loader--spinner">
             <img class="media__image" src="../assets/img/sbertech/history-option-a-1140.webp" srcset="../assets/img/sbertech/history-option-a-1140.webp 1140w, ../assets/img/sbertech/history-option-a-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="876" alt="Option A in Platform V ABAC: the History page for walker85@acme.corp in res-domain-144 with Comparison mode switched on. Two snapshots are ticked in the table of updates, creations and deletions, and a bar at the bottom reads “2 selected” with Export and Compare buttons." loading="lazy" decoding="async">
+                 width="2160" height="720" alt="Option A: the History table for walker85@acme.corp with a Comparison switch on. Two snapshots are ticked, and a bar at the bottom says 2 selected, with Cancel, Export and Compare buttons." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
@@ -294,21 +302,34 @@
           <span class="image-loader image-loader--spinner">
             <img class="media__image" src="../assets/img/sbertech/history-option-b-1140.webp" srcset="../assets/img/sbertech/history-option-b-1140.webp 1140w, ../assets/img/sbertech/history-option-b-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="1308" alt="Option B: the same History page without checkboxes. The latest snapshot is marked “Current”, and hovering a row’s compare icon shows the tooltip “Compare with the current”, so any snapshot can be compared with the current state in one click." loading="lazy" decoding="async">
+                 width="2160" height="1152" alt="Option B: the History table with the current snapshot marked Current at the top and a Compare with the current button on every other row, so one click compares any snapshot with the current state." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
       </figure>
 
+      <!-- === TEXT — a paragraph without a title or number === -->
+      <div class="paragraph">
+        <p class="case-section__body body-c-regular">Here we are — broken attributes found! Now an admin can fix the missing access for the user</p>
+      </div>
+
       <!-- === IMAGES ===
            Each image: the 1140px file for normal screens, the 2160px file for
            retina screens and when clicked (opens full size). -->
       <figure class="media">
-        <a class="media__link" href="../assets/img/sbertech/snapshots-comparison-2160.webp">
+        <a class="media__link" href="../assets/img/sbertech/history-result-2160.webp">
           <span class="image-loader image-loader--spinner">
-            <img class="media__image" src="../assets/img/sbertech/snapshots-comparison-1140.webp" srcset="../assets/img/sbertech/snapshots-comparison-1140.webp 1140w, ../assets/img/sbertech/snapshots-comparison-2160.webp 2160w"
+            <img class="media__image" src="../assets/img/sbertech/history-result-1140.webp" srcset="../assets/img/sbertech/history-result-1140.webp 1140w, ../assets/img/sbertech/history-result-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="1308" alt="Snapshots comparison for walker85@acme.corp: the current snapshot (A) against an earlier one (B), opened from the History page. The Difference tab highlights changed values — status, compliance zones, spend limit, risk score and sync status — and marks added lines, such as passkey and reviewedBy, separately from removed ones, such as the ATTR_MISSING sync errors." loading="lazy" decoding="async">
+                 width="2160" height="1152" alt="Snapshots comparison for walker85@acme.corp: the current snapshot (15.08.2026 23:43:38) against one from 18:51:18. The difference shows the changed status, compliance zones, spending limit, risk score and sync status, the removed ATTR_MISSING errors, and the added passkey and reviewedBy fields." loading="lazy" decoding="async">
+          </span>
+          <span class="visually-hidden">(opens full size)</span>
+        </a>
+        <a class="media__link" href="../assets/img/sbertech/history-no-result-2160.webp">
+          <span class="image-loader image-loader--spinner">
+            <img class="media__image" src="../assets/img/sbertech/history-no-result-1140.webp" srcset="../assets/img/sbertech/history-no-result-1140.webp 1140w, ../assets/img/sbertech/history-no-result-2160.webp 2160w"
+                 sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
+                 width="2160" height="1152" alt="Snapshots comparison with no differences found: an empty state with a monkey holding a magnifying glass and the hint to try other snapshots to compare." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
@@ -319,13 +340,12 @@
         <h2 class="case-section__title header-h3" id="result">Result</h2>
         <div class="case-section__body case-section__body--secondary body-c-regular">
           <ul>
-            <li>Cut design time by 4 times with <a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/abac-to-be" target="_blank" rel="noopener">Claude-coded prototypes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li>Cut design time by 4 times with <a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/" target="_blank" rel="noopener">Claude-coded prototypes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
             <li>Incident investigation speed with JSON diffs (15&nbsp;min → 2&nbsp;min, estimated)</li>
             <li>Engineers create and debug policies faster (depends on access complexity)</li>
             <li>Reduced friction points in core user journeys (9 → 7 for JSON diffs)</li>
           </ul>
         </div>
-        <p class="case-section__body case-section__body--secondary body-c-regular">You also missed the import/export workflows and the <a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/edit-attributes" target="_blank" rel="noopener">heavy attributes changing feature<span class="visually-hidden"> (opens in a new tab)</span></a> — I will tell you at the interview!</p>
       </section>
 
       <!-- Add more sections above; numbers update automatically -->

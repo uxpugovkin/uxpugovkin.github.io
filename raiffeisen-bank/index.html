@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Raiffeisen Bank — Konstantin P</title>
-  <meta name="description" content="Konstantin P — Product Designer at Raiffeisen Bank, October 2022 — January 2024. Enterprise, CMS, for Bank Staff.">
+  <meta name="description" content="Konstantin P — Product Designer at Raiffeisen Bank, October 2022 — January 2024. AI Remastered, AI Localized, for Bank Staff.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#191721" media="(prefers-color-scheme: dark)">
@@ -31,7 +31,7 @@
          sidebar.js       builds the sidebar from the two files above
          mobile-bar.js    hides the phone top bar on scroll down
          image-loader.js  grey pulsing placeholder until images load
-         toggle-media.js  the Legacy / Current segments and "AI scene" switch
+         toggle-media.js  the "AI scene" switch on the Legacy image
          prefetch.js      loads the other case studies ahead -->
     <script src="../assets/js/config.js"></script>
     <script src="../assets/js/icons.js"></script>
@@ -50,40 +50,27 @@
         <h1 class="case-header__title header-h1">Raiffeisen Bank</h1>
         <p class="case-header__meta body-a-regular">Product Designer <span class="case-header__sep">•</span> October 2022&nbsp;— January 2024</p>
         <ul class="case-header__tags" aria-label="Tags">
-          <li class="tag">Enterprise</li>
-          <li class="tag">CMS</li>
+          <li class="tag">AI Remastered</li>
+          <li class="tag">AI Localized</li>
           <li class="tag">for Bank Staff</li>
         </ul>
       </header>
 
-      <!-- === LEGACY vs CURRENT ===
-           One block, four images (Figma: legaсy-demo-raiffeisen). The segment group
-           picks Legacy or Current, the "AI scene" switch picks the scene or the
-           plain screen. Images: -1x.webp (1140px) for normal screens, -2x.webp
-           (2280px) for retina screens. -->
+      <!-- === LEGACY + AI SCENE ===
+           One block, two images (Figma: legaсy-demo-raiffeisen). The "AI scene"
+           switch picks the AI-generated scene or the plain legacy screen.
+           Images: -1x.webp (1140px) for normal screens, -2x.webp (2280px)
+           for retina screens. -->
       <figure class="media">
-        <div class="toggle-media" data-type="legacy">
+        <div class="toggle-media">
           <span class="image-loader image-loader--spinner toggle-media__frame">
-            <img class="toggle-media__image" data-type="legacy" data-ai="true" src="../assets/img/raiffeisen-bank/legacy-ai-scene-1x.webp" srcset="../assets/img/raiffeisen-bank/legacy-ai-scene-1x.webp 1140w, ../assets/img/raiffeisen-bank/legacy-ai-scene-2x.webp 2280w"
+            <img class="toggle-media__image" data-ai="true" src="../assets/img/raiffeisen-bank/legacy-ai-scene-1x.webp" srcset="../assets/img/raiffeisen-bank/legacy-ai-scene-1x.webp 1140w, ../assets/img/raiffeisen-bank/legacy-ai-scene-2x.webp 2280w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
                  width="1140" height="640" alt="Before, as an AI-generated scene: the legacy collateral system on a desktop monitor in a plain grey office on a rainy winter day, with a thermos, tea in a glass holder, a stack of folders, an umbrella and a coat over the chair, and apartment blocks outside the window. On screen is the Internet Explorer “Collateral type definer” form." decoding="async">
-            <img class="toggle-media__image" data-type="legacy" data-ai="false" src="../assets/img/raiffeisen-bank/legacy-ui-1x.webp" srcset="../assets/img/raiffeisen-bank/legacy-ui-1x.webp 1140w, ../assets/img/raiffeisen-bank/legacy-ui-2x.webp 2280w"
+            <img class="toggle-media__image" data-ai="false" src="../assets/img/raiffeisen-bank/legacy-ui-1x.webp" srcset="../assets/img/raiffeisen-bank/legacy-ui-1x.webp 1140w, ../assets/img/raiffeisen-bank/legacy-ui-2x.webp 2280w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
                  width="1140" height="640" alt="Before: the legacy collateral system running in Internet Explorer (Runtime – CmsRzbRu). A dense “Collateral type definer” form stacks five grey dropdowns — main type, three subtypes and a business collateral code — above a small “Confirm collateral type” button." loading="lazy" decoding="async" aria-hidden="true">
-            <img class="toggle-media__image" data-type="current" data-ai="true" src="../assets/img/raiffeisen-bank/current-ai-scene-1x.webp" srcset="../assets/img/raiffeisen-bank/current-ai-scene-1x.webp 1140w, ../assets/img/raiffeisen-bank/current-ai-scene-2x.webp 2280w"
-                 sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="1140" height="640" alt="After: the new Raiffeisen Collateral Platform on a laptop at a field table under an umbrella, with a refinery behind the trees, a thermos, work gloves, a map and a hard hat. On screen, creating a collateral agreement: linked collateral objects — an office floor, a retail unit and a land plot — with their values and a yellow Link object button." loading="lazy" decoding="async" aria-hidden="true">
-            <img class="toggle-media__image" data-type="current" data-ai="false" src="../assets/img/raiffeisen-bank/current-ui-1x.webp" srcset="../assets/img/raiffeisen-bank/current-ui-1x.webp 1140w, ../assets/img/raiffeisen-bank/current-ui-2x.webp 2280w"
-                 sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="1140" height="640" alt="Current: the Raiffeisen Collateral Platform in the browser, creating a collateral agreement. Step two of four, Collateral objects: 8 linked objects worth 211,000,000.00 SAR, with an office floor and a retail unit listed with their addresses, owners, title deeds and market values, a yellow Link object button and Continue." loading="lazy" decoding="async" aria-hidden="true">
           </span>
-          <!-- Legacy / Current (habibi: segment-group, always Olive Night colours) -->
-          <div class="segment-group toggle-media__segments" data-theme="olive-night" role="group" aria-label="Version">
-            <button class="segment body-c-regular" type="button" data-type="legacy" aria-pressed="true"
-                    data-goatcounter-click="raiffeisen-bank-legacy-segment" data-goatcounter-title="Legacy segment — raiffeisen-bank">Legacy</button>
-            <button class="segment body-c-regular" type="button" data-type="current" aria-pressed="false"
-                    data-goatcounter-click="raiffeisen-bank-current-segment" data-goatcounter-title="Current segment — raiffeisen-bank">Current</button>
-          </div>
           <!-- The "AI scene" switch in a frosted pill (always Olive Night colours) -->
           <div class="toggle-media__control" data-theme="olive-night">
             <button class="switch-and-text toggle-media__switch" type="button" role="switch" aria-checked="true" dir="rtl"
@@ -239,7 +226,7 @@
           <span class="image-loader image-loader--spinner">
             <img class="media__image" src="../assets/img/raiffeisen-bank/payment-schedule-1140.webp" srcset="../assets/img/raiffeisen-bank/payment-schedule-1140.webp 1140w, ../assets/img/raiffeisen-bank/payment-schedule-2160.webp 2160w"
                  sizes="(max-width: 767.98px) calc(100vw - 48px), min(1140px, calc(100vw - 280px))"
-                 width="2160" height="1356" alt="Creating an insurance agreement, step 3, Payment schedule: total planned premium 70,000,000.00 SAR and a table of 7 monthly payments of 10,000,000.00 SAR with planned and actual amounts and dates, statuses Paid in full, Partially paid and Expected in April to July, Payment details buttons, and add and remove row buttons." loading="lazy" decoding="async">
+                 width="2160" height="1428" alt="Creating an insurance agreement in the Collateral Platform, step 3, Payment schedule: total planned insurance premium 80,000,000.00 SAR and a table of 8 monthly payments of 10,000,000.00 SAR from January to August 2022. The first two are Paid in full, the third is Partially paid with 100.00 SAR, and the rest are expected from April to August, with an Add payment button above the table." loading="lazy" decoding="async">
           </span>
           <span class="visually-hidden">(opens full size)</span>
         </a>
