@@ -111,6 +111,21 @@
   inset-inline-start: 0;
 }
 
+/* Numbered list in a card (<ol class="card__list">): same layout, with
+   "1." "2." … in place of the bullet */
+ol.card__list {
+  counter-reset: card-step;
+}
+
+ol.card__list li {
+  counter-increment: card-step;
+  padding-inline-start: 20px;
+}
+
+ol.card__list li::before {
+  content: counter(card-step) ".";
+}
+
 .card__list strong {
   font-weight: 700;
 }

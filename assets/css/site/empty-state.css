@@ -2,8 +2,7 @@
    EMPTY STATE  (Figma: empty-state · type=empty)
 
    Picture + title + text, centred in the middle of the page.
-   Used on the "Page not found" page (404.html) and on MA.mobile until
-   that case study is written.
+   Used on the "Page not found" page (404.html).
    ========================================================================== */
 
 .empty-state {

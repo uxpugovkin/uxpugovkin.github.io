@@ -20,7 +20,6 @@ what it is, and every block in the HTML pages has a label above it.
 index.html                 Home: greeting + case study cards
 sbertech/  ma-direct/      one folder per case study (header: title, role, tags)
 raiffeisen-bank/  t-bank/
-ma-mobile/                 placeholder ("coming soon" empty state) until the case is written
 404.html                   "page not found"
 
 assets/css/                HOW THINGS LOOK
@@ -42,7 +41,7 @@ assets/css/                HOW THINGS LOOK
     layout.css             sidebar + content column side by side
     sidebar.css            the left panel
     menu.css               one menu row: default / hover / active, divider
-    empty-state.css        "coming soon" and "page not found"
+    empty-state.css        "page not found"
     case-header.css        case study title, role, tags + the paragraph block
     case-section.css       numbered text sections (01, 02…), JTBD block, tablet layout
     home-cards.css         the big cards on the home page
@@ -85,8 +84,7 @@ build, with `–––` rules between the groups:
 layout                   the page shell: github-sidebar, menu, the content column
 storefront               the home page grid of case study cards
 sbertech, ma-direct,     one page per case study, each holding that case's
-raiffeisen, t-bank,      <page>-page frame plus its legacy-vs-new sources
-ma-mobile
+raiffeisen, t-bank       <page>-page frame plus its legacy-vs-new sources
 visuals                  cover scenes and other rendered artwork
 ```
 
@@ -104,7 +102,6 @@ Legacy block and the section images are exported from.
 The menu on every page updates automatically. Icons (Figma `icons/…`, stored in `icons.js`):
 `desktop` for web and desktop products, `phone` for mobile apps, `worker` for tools and systems, `folder` for collections. `{ divider: true }` draws the 2px
 divider between groups, as in the Figma `github-sidebar`: the four desktop cases, a divider, then "Habibi UI".
-MA.mobile is not in the menu; its page is reached from its card on the home page.
 
 A menu item can also link to another site: give it the full address and `external: true`, and it opens in a new
 browser tab (prefetch.js skips it). Example:
@@ -145,7 +142,7 @@ it steps down to H1 + H3.
 Below it is a column of case study cards (Figma: Card component). Each card is a
 `<li class="storefront__item storefront__item--<page>">` with an `<a class="case-card">` inside:
 the title (Header/H1) in a white pill (`case-card__text`: pure/0, radius/full, padding 13/20/11, black at 88%); the card has 48px squircle corners (`corner-shape: squircle`) and 24px padding, title on top and tags at the bottom. The cards sit in one column, full width,
-16px apart, like the five 1140×568 cards in Figma. Cards are flexible: they fill the space between the side
+16px apart, like the 1140×568 cards in Figma. Cards are flexible: they fill the space between the side
 paddings, and their height follows the width at 1140:568, never below 240px.
 
 To give a card a picture, add `case-card--image` to the link and an `<span class="image-loader case-card__media"><img …></span>`
@@ -179,8 +176,9 @@ Each half is up to 564px; export them at 1032px with a 564px copy. When the bloc
 ## Cards
 
 Every case study has the reflection block (Figma: `image-frame`) right after Outcomes,
-as a `<section class="cards">` with two equal columns. Every case study uses the set below. Situation is a plain `<p class="body-c-regular">`; the others are usually
-`<ul class="card__list">` bullet lists, or a `<p>` when the card is one paragraph or a "..." placeholder:
+as a `<section class="cards">` with two equal columns. Every case study uses the set below (T-bank calls the Problem card "Task"). Situation is a plain `<p class="body-c-regular">`; the others are usually
+`<ul class="card__list">` bullet lists, `<ol class="card__list">` numbered lists (T-bank Actions), a `<p>` followed by a list,
+or a `<p>` when the card is one paragraph or a "..." placeholder:
 
 | Column | Card | Classes |
 |---|---|---|

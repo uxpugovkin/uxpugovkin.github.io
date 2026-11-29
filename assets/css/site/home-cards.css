@@ -199,7 +199,7 @@
   opacity: 0.88; /* Figma: the title layer at 88% */
 }
 
-/* A card with a picture (all five have one) */
+/* A card with a picture (all of them have one) */
 .case-card--image {
   isolation: isolate;
 }

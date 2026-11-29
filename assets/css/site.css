@@ -25,7 +25,7 @@
 @import url("site/menu.css");              /* one menu row: default / hover / active */
 
 /* Page blocks */
-@import url("site/empty-state.css");       /* "coming soon" and "page not found" */
+@import url("site/empty-state.css");       /* "page not found" */
 @import url("site/case-header.css");       /* case study title, role, tags + text block */
 @import url("site/case-section.css");      /* numbered text sections (01, 02…) */
 @import url("site/home-cards.css");        /* the four big cards on the home page */
