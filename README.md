@@ -18,8 +18,8 @@ what it is, and every block in the HTML pages has a label above it.
 
 ```
 index.html                 Home: greeting + case study cards
-sbertech/  ma-direct/      one folder per case study (header: title, role, tags)
-raiffeisen-bank/  t-bank/
+sbertech/  raiffeisen-bank/  one folder per case study (header: title, role, tags)
+t-bank/
 404.html                   "page not found"
 
 assets/css/                HOW THINGS LOOK
@@ -83,8 +83,8 @@ build, with `–––` rules between the groups:
 ```
 layout                   the page shell: github-sidebar, menu, the content column
 storefront               the home page grid of case study cards
-sbertech, ma-direct,     one page per case study, each holding that case's
-raiffeisen, t-bank       <page>-page frame plus its legacy-vs-new sources
+sbertech, raiffeisen,    one page per case study, each holding that case's
+t-bank                   <page>-page frame plus its legacy-vs-new sources
 visuals                  cover scenes and other rendered artwork
 ```
 
@@ -94,14 +94,14 @@ Legacy block and the section images are exported from.
 
 ## Add a case study
 
-1. Copy the `ma-direct/` folder (it has the current card set and JTBD blocks) and rename the copy, e.g. `new-project/`.
-2. In `new-project/index.html`, change `data-page="ma-direct"` to `new-project` and update the `<title>`.
+1. Copy the `sbertech/` folder (it has the current card set and JTBD blocks) and rename the copy, e.g. `new-project/`.
+2. In `new-project/index.html`, change `data-page="sbertech"` to `new-project` and update the `<title>`.
 3. Add one line to `assets/js/config.js`:
    `{ id: "new-project", title: "New Project", href: "new-project/", icon: "desktop" }`
 
 The menu on every page updates automatically. Icons (Figma `icons/…`, stored in `icons.js`):
 `desktop` for web and desktop products, `phone` for mobile apps, `worker` for tools and systems, `folder` for collections. `{ divider: true }` draws the 2px
-divider between groups, as in the Figma `github-sidebar`: the four desktop cases, a divider, then "Habibi UI".
+divider between groups, as in the Figma `github-sidebar`: the three desktop cases, a divider, then "Habibi UI".
 
 A menu item can also link to another site: give it the full address and `external: true`, and it opens in a new
 browser tab (prefetch.js skips it). Example:
@@ -227,8 +227,8 @@ The habibi **switch** (Accent, compact) is a `<button role="switch" aria-checked
 `<span class="switch"><span class="switch__knob"></span></span>` inside; `switch-and-text` adds the label.
 Hover and disabled states come from the library, and inside `dir="rtl"` it mirrors like the Figma rtl variant.
 
-A **toggle-media** block is the Legacy block on MA.direct, Raiffeisen Bank and T-bank (Figma
-`legaсy-demo-ma`, `legaсy-demo-raiffeisen`, `legaсy-demo-t-bank`). Two images share one 1140×640 slot, one per
+A **toggle-media** block is the Legacy block on Raiffeisen Bank and T-bank (Figma
+`legaсy-demo-raiffeisen`, `legaсy-demo-t-bank`). Two images share one 1140×640 slot, one per
 component variant: `legacy-ai-scene` (AI scene = true) and `legacy-ui` (AI scene = false), each as `-1x.webp` (1140px) and
 `-2x.webp` (2280px). Export each variant whole, with the switch hidden, so the picture comes out
 already cropped to the slot. Each `<img>` carries `data-ai="true|false"`.
@@ -253,7 +253,7 @@ The site follows the visitor's system setting: **olive** by day and **olive-nigh
 All four habibi themes are in `assets/css/tokens/`, one file each. To force one, add `data-theme="olive"`, `"olive-night"`, `"light"` or `"dark"` to `<html>`.
 
 A page can use another day / night pair, like a variable mode set on one Figma frame.
-`<html data-palette="classic">` switches that page to **light** by day and **dark** by night (MA.direct uses it).
+`<html data-palette="classic">` switches that page to **light** by day and **dark** by night (no page uses it at the moment).
 In the build script it is the page's `palette="classic"` field, which also sets the browser bar colour.
 
 ## Right-to-left

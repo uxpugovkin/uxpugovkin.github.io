@@ -1,7 +1,7 @@
 /* ==========================================================================
    TOGGLE MEDIA — the Legacy block with the "AI scene" switch
 
-   Used on MA.direct, Raiffeisen Bank and T-bank. One block holds two
+   Used on Raiffeisen Bank and T-bank. One block holds two
    images of the legacy product and an "AI scene" switch:
    - a switch click flips aria-checked, which moves the knob
    Then the image whose data-ai matches the switch is shown; the other one

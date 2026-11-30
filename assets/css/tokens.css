@@ -14,7 +14,7 @@
 
    A page can use another day / night pair, like a variable mode set on a
    Figma frame. Add it to the page's <html> tag:
-     <html data-palette="classic">   day → Light, night → Dark  (MA.direct)
+     <html data-palette="classic">   day → Light, night → Dark
 
    To force one theme for a whole page, whatever the device says:
      <html data-theme="olive">   "olive-night"   "light"   "dark"

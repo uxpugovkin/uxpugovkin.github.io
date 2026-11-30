@@ -28,7 +28,7 @@
 @import url("site/empty-state.css");       /* "page not found" */
 @import url("site/case-header.css");       /* case study title, role, tags + text block */
 @import url("site/case-section.css");      /* numbered text sections (01, 02…) */
-@import url("site/home-cards.css");        /* the four big cards on the home page */
+@import url("site/home-cards.css");        /* the three big cards on the home page */
 @import url("site/media.css");             /* image blocks, video, images side by side */
 @import url("site/toggle-media.css");      /* Legacy: two images + the "AI scene" switch */
 @import url("site/arrow.css");             /* the down arrow between before / after */

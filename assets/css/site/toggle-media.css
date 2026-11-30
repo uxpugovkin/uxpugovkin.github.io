@@ -1,5 +1,5 @@
 /* ==========================================================================
-   TOGGLE MEDIA — Legacy with an AI scene  (Figma: legaсy-demo-ma / -raiffeisen / -t-bank)
+   TOGGLE MEDIA — Legacy with an AI scene  (Figma: legaсy-demo-raiffeisen / -t-bank)
 
    Two images share one 1140 × 640 slot, like the two variants of the
    Figma component (AI-scene = True / False). The switch picks the AI
@@ -18,7 +18,7 @@
    assets/js/toggle-media.js puts aria-hidden="true" on the image that is
    not shown; the CSS below makes it transparent.
 
-   Used on MA.direct, Raiffeisen Bank and T-bank.
+   Used on Raiffeisen Bank and T-bank.
    ========================================================================== */
 
 .toggle-media {
