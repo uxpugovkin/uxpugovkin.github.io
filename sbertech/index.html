@@ -71,7 +71,7 @@
       <!-- === SECTION — numbered automatically (01, 02…): title + text === -->
       <section class="paragraph case-section" aria-labelledby="outcomes">
         <h2 class="case-section__title header-h3" id="outcomes">Outcomes</h2>
-        <p class="case-section__body body-c-regular">Sberbank moved closer to <strong>full software sovereignty</strong> by replacing legacy SAP modules from the <strong>ground up with ABAC</strong>, an in-house tool to manage access for every Sber employee (200k+)</p>
+        <p class="case-section__body body-c-regular">Sberbank moved closer to <strong>full software sovereignty</strong>. It replaced legacy SAP modules with <strong>ABAC</strong>, an in-house tool. ABAC manages access for every Sber employee (200k+).</p>
       </section>
 
       <!-- === REFLECTION CARDS ===
@@ -82,39 +82,41 @@
           <div class="cards__col">
             <article class="card card--grow">
               <h2 class="card__title body-a-regular">Situation</h2>
-              <p class="body-c-regular">Economic sanctions imposed on Russia deprived developers of their usual software: Git, source control, Jira, Confluence, development environments, and more. Businesses became limited in delivering and maintaining applications. Fintech, govtech, foodtech, and other sectors are vulnerable. Sbertech, as a tech giant, is working on replacing software for engineers.</p>
+              <p class="body-c-regular">Sanctions cut developers in Russia off from their usual software: Git, Jira, Confluence, development environments and more. Businesses lost speed in delivering and maintaining applications. Fintech, govtech, foodtech and other sectors are at risk. Sbertech is a tech giant. It now replaces software for engineers.</p>
             </article>
             <article class="card card--grow">
               <h2 class="card__title body-a-regular">Actions</h2>
               <ul class="card__list body-c-regular">
                 <li>Ran a kick-off with the product team</li>
-                <li>Turned engineer speech into JTBD stories</li>
+                <li>Turned engineer feedback into JTBD stories</li>
                 <li>Prototyped features missing in the earlier ABAC version</li>
-                <li>Delivered «wow» with Claude-coded prototypes (despite restrictions)</li>
-                <li>Additionally prototyped a REGO policy testing tool from zero</li>
-                <li>Ran UX testing and fixed the prototype</li>
-                <li>Signed off solutions for Q2 and Q3 releases</li>
+                <li>Coded prototypes with Claude, despite tool restrictions</li>
+                <li>Prototyped a REGO policy testing tool from zero</li>
+                <li>Ran internal feedback sessions and fixed the prototypes</li>
+                <li>Scored core journeys with PURE by NN/g</li>
+                <li>Signed off solutions for the Q2 and Q3 releases</li>
               </ul>
             </article>
           </div>
           <div class="cards__col">
             <article class="card card--grow">
               <h2 class="card__title body-a-regular">Task</h2>
-              <p class="body-c-regular">When an employee loses access to resources (site, tool, edit rights), they cannot work while waiting for the issue to be resolved. Admins need a tool to resolve tickets faster.</p>
+              <p class="body-c-regular">Some employees lose access to a site, tool or edit rights. They cannot work until someone fixes it. Admins need a tool to resolve these tickets faster. I am the only product designer on ABAC. I own its whole interface.</p>
             </article>
             <article class="card card--grow">
               <h2 class="card__title body-a-regular">Result</h2>
               <ul class="card__list body-c-regular">
-                <li>Cut design time by 4 times with <a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/" target="_blank" rel="noopener">Claude-coded prototypes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
-                <li>Incident investigation speed with JSON diffs (15&nbsp;min → 2&nbsp;min, estimated)</li>
-                <li>Engineers create and debug policies faster (depends on access complexity)</li>
-                <li>Reduced friction points in core user journeys (9 → 7 for JSON diffs)</li>
+                <li>Design time 4 times shorter with <a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/" target="_blank" rel="noopener">coded prototypes<span class="visually-hidden"> (opens in a new tab)</span></a> (my estimate)</li>
+                <li>Investigation with JSON diffs: 15 to 2&nbsp;min (admin and PO estimate)</li>
+                <li>Faster policy creation and debugging, based on complexity</li>
+                <li>PURE score for JSON diffs: 9 to 7 (lower is better)</li>
+                <li>Q2 and Q3 releases are live in production</li>
               </ul>
             </article>
             <article class="card">
               <h2 class="card__title body-a-regular">Fails</h2>
               <ul class="card__list body-c-regular">
-                <li>Missed a couple of edge cases in history-snapshot comparison</li>
+                <li>Missed edge cases in snapshot comparison. Fixed them after the call</li>
                 <li>Said “yes” to out-of-scope work near the end of the quarter</li>
               </ul>
             </article>
@@ -127,18 +129,18 @@
         <h2 class="case-section__title header-h3" id="making-broken-records-visible">Making broken records visible</h2>
         <div class="case-jtbd body-c-regular">
           <p class="body-c-bold">JTBD №1</p>
-          <p>When attributes fail to sync and I only find out because someone reports lost access, I want to see empty attributes and stale sync times right in the user list, so I catch broken records before they turn into tickets</p>
+          <p>When attributes fail to sync, I learn about it only from lost-access reports. I want to see empty attributes and stale sync times in the user list. Then I catch broken records before they become tickets.</p>
         </div>
         <div class="case-section__body body-c-regular">
           <ul>
-            <li>Designed a new table with new columns to help admins spot users with issues</li>
-            <li>Designed import/export workflows for bulk attribute updates (very helpful, hard to measure)</li>
-            <li>Insisted on starting search when 1 character is entered (short-name case was missed)</li>
-            <li>Insisted on collapsing 5 search fields into one search bar (admins do not need to choose a field)</li>
-            <li>Insisted on highlighting stale sync dates for easy spotting</li>
+            <li>Designed a new table with columns that show users with issues</li>
+            <li>Designed import and export for bulk attribute updates</li>
+            <li>Pushed for search from the first character. The short-name case was missed before</li>
+            <li>Pushed to merge 5 search fields into one search bar</li>
+            <li>Pushed to highlight stale sync dates</li>
           </ul>
         </div>
-        <p class="case-section__body body-c-regular">User feedback revealed that users do not like “filled” or “empty” attributes because they are not an error or mistake. “Assigned” and “unassigned” are completely normal, because sometimes it happens.</p>
+        <p class="case-section__body body-c-regular">User feedback showed one thing. Admins do not read “filled” or “empty” attributes as errors. “Assigned” and “unassigned” are normal states.</p>
       </section>
 
       <!-- === IMAGES ===
@@ -170,16 +172,16 @@
         <h2 class="case-section__title header-h3" id="spotting-the-attribute-that-broke">Spotting the attribute that broke</h2>
         <div class="case-jtbd body-c-regular">
           <p class="body-c-bold">JTBD №2</p>
-          <p>When a user can’t reach a resource their colleague can, I want to compare both sets of attributes, so I can spot the difference myself instead of reading raw files</p>
+          <p>A user cannot reach a resource. A colleague can. I want to compare both sets of attributes. Then I find the difference myself, without raw files.</p>
         </div>
         <div class="case-section__body body-c-regular">
           <ul>
-            <li>Researched JSON diff methods and aligned with technical constraints</li>
+            <li>Researched JSON diff methods and checked technical constraints</li>
             <li>Prototyped and proposed a new workflow</li>
-            <li>Chose overlaps over split view (spots differences instantly, no eye scanning needed)</li>
+            <li>Chose an overlapping view over a split view. Differences show at once</li>
           </ul>
         </div>
-        <p class="case-section__body body-c-regular">After UX test, added login names and labels for both JSONs to make it more obvious.</p>
+        <p class="case-section__body body-c-regular">After the UX test, I added login names and labels to both JSONs. Now each side is clear.</p>
       </section>
 
       <!-- === IMAGES ===
@@ -208,7 +210,7 @@
 
       <!-- === TEXT — a paragraph without a title or number === -->
       <div class="paragraph">
-        <p class="case-section__body body-c-regular">For an admin hunting the attribute that breaks a user’s access, the unified view keeps everything in one column, with both values of each changed attribute on a single line. The eye moves straight down the list and never jumps between columns to match rows. Identical lines appear only once, so the differences stand out and the admin reaches the broken attribute faster.</p>
+        <p class="case-section__body body-c-regular">An admin looks for the attribute that broke the access of a user. The unified view keeps everything in one column. Both values of a changed attribute sit on one line. The eye moves straight down and never jumps between columns. Identical lines show only once. The differences stand out. The admin finds the broken attribute faster.</p>
       </div>
 
       <!-- === IMAGES ===
@@ -230,17 +232,17 @@
         <h2 class="case-section__title header-h3" id="building-a-playground-with-a-sandbox">Building a playground with a sandbox</h2>
         <div class="case-jtbd body-c-regular">
           <p class="body-c-bold">JTBD №3</p>
-          <p>When I write a policy that decides who gets access, I want to test it against different users and conditions before it goes live, so I catch mistakes early</p>
+          <p>I write a policy that decides who gets access. I want to test it against different users and conditions before release. Then I catch mistakes early.</p>
         </div>
         <div class="case-section__body body-c-regular">
           <ul>
-            <li>Ran kick-off with side product team</li>
-            <li>Jumped into unfamiliar software testing field</li>
-            <li>Designed information architecture covering all user stories</li>
-            <li><a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/rego-playground" target="_blank" rel="noopener">Built a live-coded prototype<span class="visually-hidden"> (opens in a new tab)</span></a> from scratch as a plugin, within side low-code platform limits</li>
+            <li>Ran a kick-off with a side product team</li>
+            <li>Learned the unfamiliar field of software testing</li>
+            <li>Designed an information architecture for all user stories</li>
+            <li><a class="text-link" href="https://uxpugovkin.github.io/habibi-ui/rego-playground" target="_blank" rel="noopener">Built a live prototype<span class="visually-hidden"> (opens in a new tab)</span></a> from scratch as a plugin for a low-code platform</li>
           </ul>
         </div>
-        <p class="case-section__body body-c-regular">Admins can now test access policies with different user auth contexts and debug policies faster. This feature makes them faster, but we do not know the exact number. One policy can be simple; another can involve a dozen nested policies.</p>
+        <p class="case-section__body body-c-regular">Admins can now test policies with different auth contexts. They debug policies faster. We do not know by how much. One policy can be simple. Another can include a dozen nested policies.</p>
       </section>
 
       <!-- === IMAGES ===
@@ -269,21 +271,21 @@
 
       <!-- === SECTION — numbered automatically (01, 02…): title + text === -->
       <section class="paragraph case-section" aria-labelledby="it-worked-yesterday-an-investigation">
-        <h2 class="case-section__title header-h3" id="it-worked-yesterday-an-investigation">“It worked yesterday” — an investigation</h2>
+        <h2 class="case-section__title header-h3" id="it-worked-yesterday-an-investigation">“It worked yesterday”: an investigation</h2>
         <div class="case-jtbd body-c-regular">
           <p class="body-c-bold">JTBD №4</p>
-          <p>When a user loses access they had yesterday, I want to compare their attributes before and after in the ABAC UI, so I can see which one dropped without asking a developer to pull the data</p>
+          <p>A user lost access they had yesterday. I want to compare their attributes before and after in the ABAC UI. Then I see which one dropped. I do not need a developer to pull the data.</p>
         </div>
         <div class="case-section__body body-c-regular">
           <ul>
-            <li>Designed a brand new workflow</li>
-            <li>Reused JSON diff widget</li>
+            <li>Designed a new workflow</li>
+            <li>Reused the JSON diff widget</li>
             <li>Proposed two options</li>
-            <li>Insisted on keeping search and share buttons visible (do not hide features under hotkeys)</li>
+            <li>Kept search and share buttons visible, not hidden under hotkeys</li>
           </ul>
         </div>
-        <p class="case-section__body body-c-regular">Option A — the user searches, filters, and pins two history snapshots using the bulk-operation table controls, then clicks the compare button. Option B — the user finds the snapshot with no issues and compares it with the current state in one click.</p>
-        <p class="case-section__body body-c-regular">Option A was attractive because it seemed easy to enable every possible table component feature. Option B won the tradeoff, because it compares the current snapshot with a chosen one in a single click, without the cumbersome table UI and its four-plus user clicks.</p>
+        <p class="case-section__body body-c-regular">Option A: the user searches, filters and pins two history snapshots in the table. Then the user clicks Compare. Option B: the user finds a snapshot with no issues. One click compares it with the current state.</p>
+        <p class="case-section__body body-c-regular">Option A looked attractive. It used every feature of the table component. Option B won. It compares a chosen snapshot with the current one in one click. Option A needed the heavy table UI and four or more clicks.</p>
       </section>
 
       <!-- === IMAGES ===
@@ -312,7 +314,7 @@
 
       <!-- === TEXT — a paragraph without a title or number === -->
       <div class="paragraph">
-        <p class="case-section__body body-c-regular">Here we are — broken attributes found! Now an admin can fix the missing access for the user</p>
+        <p class="case-section__body body-c-regular">Broken attributes found. Now the admin can restore access for the user.</p>
       </div>
 
       <!-- === IMAGES ===
